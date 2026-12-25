@@ -1,8 +1,10 @@
 // ==UserScript==
 // @name         Better Blackboard (SUSTech UX Enhancer)
 // @namespace    better-blackboard-sustech
-// @version      0.1.1
+// @version      0.1.2
 // @description  Client-side UX improvements for SUSTech Blackboard Learn: high-contrast sticky sidebar, comfortable reading typography, optional soft dark mode, announcement/content filter & collapse, shortcuts, and portal layout polish.
+// @updateURL    https://raw.githubusercontent.com/AlphaNemo/better-blackboard/main/better-blackboard.user.js
+// @downloadURL  https://raw.githubusercontent.com/AlphaNemo/better-blackboard/main/better-blackboard.user.js
 // @match        https://bb.sustech.edu.cn/*
 // @run-at       document-end
 // @grant        GM_getValue
