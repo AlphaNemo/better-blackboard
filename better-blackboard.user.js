@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Better Blackboard (SUSTech UX Enhancer)
 // @namespace    better-blackboard-sustech
-// @version      0.1.0
+// @version      0.1.1
 // @description  Client-side UX improvements for SUSTech Blackboard Learn: high-contrast sticky sidebar, comfortable reading typography, optional soft dark mode, announcement/content filter & collapse, shortcuts, and portal layout polish.
 // @match        https://bb.sustech.edu.cn/*
 // @run-at       document-end
@@ -91,9 +91,21 @@ html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed),
 html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) #menuWrap,
 html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) .menuWrap-inner,
 html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) #courseMenuPalette,
+html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) #courseMenuPalette_paletteTitleHeading,
+html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) .navPaletteContent,
 html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) #courseMenuPalette_contents {
   background-color: #22272e !important;
   background-image: none !important;
+}
+
+html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) #courseMenuPalette_contents li {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) ul.nav.u_floatThis-right,
+html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) ul.nav.u_floatThis-right a {
+  background-color: #22272e !important;
 }
 
 html[data-bb-ux="on"][data-bb-sidebar="on"] #navigationPane:not(.navcollapsed) #menuWrap {
